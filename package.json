@@ -1,12 +1,11 @@
+
 {
   "name": "gx-bot",
   "version": "1.0.0",
   "private": true,
-  "description": "GX_ BOT - WhatsApp Cloud API starter",
-  "main": "src/index.js",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "start": "node index.js"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
